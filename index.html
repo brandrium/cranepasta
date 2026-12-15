@@ -39,6 +39,20 @@
    ]
   },
   {
+   "@type": "WebSite",
+   "@id": "https://cranepasta.brandrium.kr/#website",
+   "url": "https://cranepasta.brandrium.kr/",
+   "name": "크레인파스타",
+   "alternateName": [
+    "크레인 파스타",
+    "Crane Pasta"
+   ],
+   "inLanguage": "ko-KR",
+   "publisher": {
+    "@id": "https://cranepasta.brandrium.kr/#brand"
+   }
+  },
+  {
    "@type": "Restaurant",
    "@id": "https://cranepasta.brandrium.kr/#buldang",
    "name": "크레인파스타 불당본점",
@@ -662,6 +676,7 @@ details.terms summary{cursor:pointer;padding:4px 0;text-decoration:underline;tex
 .st-info .go a{color:var(--ink);text-underline-offset:3px}
 @media (max-width:900px){.st-info{grid-template-columns:minmax(0,1fr)}}
 #why .points{grid-template-columns:minmax(0,1fr)} /* 칸 2개라 위아래로 쌓아 왼쪽 사진 높이와 맞춘다 */
+.dishes img,.scene img{height:auto} /* 사진에 width·height를 적어도 CSS aspect-ratio가 높이를 정하게(없으면 1280px로 늘어남) */
 /* 개설 절차 */
 .steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 0;counter-reset:s}
 .steps li{position:relative;counter-increment:s;padding:46px 24px 0 0;border-top:1px solid var(--ink)}
@@ -832,7 +847,7 @@ details.terms summary{cursor:pointer;padding:4px 0;text-decoration:underline;tex
   </div>
 </div>
   <!-- ④ 사진: 크레인파스타 불당본점 음식과 메뉴판(대표 제공, 2026-12-14) -->
-  <figure class="hero-photo fx fade-y"><img src="img/hero-960.webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w" sizes="(min-width:1101px) 48vw, 100vw" alt="초록 테 접시에 담긴 크림 파스타 뒤로 PIZZA·RISOTTO·PASTA가 적힌 Crane 메뉴판" style="object-position:50% 64%" fetchpriority="high" decoding="async"></figure>
+  <figure class="hero-photo fx fade-y"><img src="img/hero-960.webp" width="960" height="1280" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w" sizes="(min-width:1101px) 48vw, 100vw" alt="초록 테 접시에 담긴 크림 파스타 뒤로 PIZZA·RISOTTO·PASTA가 적힌 Crane 메뉴판" style="object-position:50% 64%" fetchpriority="high" decoding="async"></figure>
 </div>
 <div class="wrap">
 
@@ -847,12 +862,12 @@ details.terms summary{cursor:pointer;padding:4px 0;text-decoration:underline;tex
   </div>
   <!-- 메뉴마다 li 하나. 실제 사이트는 서버(B.storesSrc) 응답의 menus(어드민 매장·메뉴 화면에서 넣은 목록)로 바뀌고, 이 목록은 서버가 안 될 때 보이는 기본값 -->
   <ul class="dishes">
-    <li><img src="img/dish1-960.webp" srcset="img/dish1-640.webp 640w, img/dish1-960.webp 960w" sizes="(min-width:700px) 30vw, 46vw" alt="새우가 들어간 크림 파스타" loading="lazy" decoding="async"></li>
-    <li><img src="img/dish2-1280.webp" srcset="img/dish2-640.webp 640w, img/dish2-1280.webp 1280w" sizes="(min-width:700px) 30vw, 46vw" alt="치즈 가루를 듬뿍 뿌린 토마토 파스타" loading="lazy" decoding="async"></li>
-    <li><img src="img/dish3-1080.webp" srcset="img/dish3-640.webp 640w, img/dish3-1080.webp 1080w" sizes="(min-width:700px) 30vw, 46vw" alt="바질 소스 파스타 세 접시" loading="lazy" decoding="async"></li>
-    <li><img src="img/dish4-960.webp" srcset="img/dish4-640.webp 640w, img/dish4-960.webp 960w" sizes="(min-width:700px) 30vw, 46vw" alt="치즈가 길게 늘어나는 페퍼로니 피자" loading="lazy" decoding="async"></li>
-    <li><img src="img/dish5-960.webp" srcset="img/dish5-640.webp 640w, img/dish5-960.webp 960w" sizes="(min-width:700px) 30vw, 46vw" alt="햄과 잎채소를 올린 피자" loading="lazy" decoding="async"></li>
-    <li><img src="img/dish6-1280.webp" srcset="img/dish6-640.webp 640w, img/dish6-1280.webp 1280w" sizes="(min-width:700px) 30vw, 46vw" alt="구운 고기와 감자튀김, 샐러드를 담은 플레이트" loading="lazy" decoding="async"></li>
+    <li><img src="img/dish1-960.webp" width="960" height="1280" srcset="img/dish1-640.webp 640w, img/dish1-960.webp 960w" sizes="(min-width:700px) 30vw, 46vw" alt="새우가 들어간 크림 파스타" loading="lazy" decoding="async"></li>
+    <li><img src="img/dish2-1280.webp" width="1280" height="1280" srcset="img/dish2-640.webp 640w, img/dish2-1280.webp 1280w" sizes="(min-width:700px) 30vw, 46vw" alt="치즈 가루를 듬뿍 뿌린 토마토 파스타" loading="lazy" decoding="async"></li>
+    <li><img src="img/dish3-1080.webp" width="1080" height="660" srcset="img/dish3-640.webp 640w, img/dish3-1080.webp 1080w" sizes="(min-width:700px) 30vw, 46vw" alt="바질 소스 파스타 세 접시" loading="lazy" decoding="async"></li>
+    <li><img src="img/dish4-960.webp" width="960" height="1280" srcset="img/dish4-640.webp 640w, img/dish4-960.webp 960w" sizes="(min-width:700px) 30vw, 46vw" alt="치즈가 길게 늘어나는 페퍼로니 피자" loading="lazy" decoding="async"></li>
+    <li><img src="img/dish5-960.webp" width="960" height="1280" srcset="img/dish5-640.webp 640w, img/dish5-960.webp 960w" sizes="(min-width:700px) 30vw, 46vw" alt="햄과 잎채소를 올린 피자" loading="lazy" decoding="async"></li>
+    <li><img src="img/dish6-1280.webp" width="1280" height="1280" srcset="img/dish6-640.webp 640w, img/dish6-1280.webp 1280w" sizes="(min-width:700px) 30vw, 46vw" alt="구운 고기와 감자튀김, 샐러드를 담은 플레이트" loading="lazy" decoding="async"></li>
   </ul>
   <ul class="menu-list">
     <li class="mn"><div><h3>투움바 파스타</h3></div><span class="mn-price">12,900원</span></li>
@@ -879,9 +894,9 @@ details.terms summary{cursor:pointer;padding:4px 0;text-decoration:underline;tex
   <!-- 카카오맵에 '크레인파스타'로 나오는 영업 매장(2026-12-14). 본사가 어드민에 매장을 넣으면 B.storesSrc로 그 목록을 받는다 -->
   <div class="reel">
   <ul class="reel-track">
-    <li><div class="store"><span class="st-ph"><img src="img/st-buldang-960.webp" srcset="img/st-buldang-640.webp 640w, img/st-buldang-960.webp 960w" sizes="(min-width:1001px) 22vw, 70vw" alt="콘크리트 벽에 Crane 간판이 걸린 불당본점 안" style="object-position:50% 40%" loading="lazy" decoding="async"></span><span class="st-tag">1호점</span><b>불당본점</b><span class="st-meta">충남 천안시 서북구 불당동</span><span class="st-go"><a href="https://m.place.naver.com/restaurant/1420335760/home" target="_blank" rel="noopener">플레이스 보기</a><a href="https://place.map.kakao.com/459783727" target="_blank" rel="noopener">카카오맵 보기</a></span></div></li>
-    <li><div class="store"><span class="st-ph"><img src="img/st-tangjeong-1055.webp" srcset="img/st-tangjeong-640.webp 640w, img/st-tangjeong-1055.webp 1055w" sizes="(min-width:1001px) 22vw, 70vw" alt="모퉁이 통유리에 빨간 문과 Crane 간판이 달린 탕정직영점" style="object-position:50% 18%" loading="lazy" decoding="async"></span><span class="st-tag">2호점</span><b>탕정직영점</b><span class="st-meta">충남 아산시 탕정면</span><span class="st-go"><a href="https://m.place.naver.com/restaurant/1246085125/home" target="_blank" rel="noopener">플레이스 보기</a><a href="https://place.map.kakao.com/227619303" target="_blank" rel="noopener">카카오맵 보기</a></span></div></li>
-    <li><div class="store"><span class="st-ph"><img src="img/st-sinjeongho-1280.webp" srcset="img/st-sinjeongho-640.webp 640w, img/st-sinjeongho-1280.webp 1280w" sizes="(min-width:1001px) 22vw, 70vw" alt="창밖으로 호수가 보이는 신정호직영점 테라스" style="object-position:50% 55%" loading="lazy" decoding="async"></span><span class="st-tag">3호점</span><b>신정호직영점</b><span class="st-meta">충남 아산시 방축동</span><span class="st-go"><a href="https://m.place.naver.com/restaurant/2097233412/home" target="_blank" rel="noopener">플레이스 보기</a><a href="https://place.map.kakao.com/962646506" target="_blank" rel="noopener">카카오맵 보기</a></span></div></li>
+    <li><div class="store"><span class="st-ph"><img src="img/st-buldang-960.webp" width="960" height="1280" srcset="img/st-buldang-640.webp 640w, img/st-buldang-960.webp 960w" sizes="(min-width:1001px) 22vw, 70vw" alt="콘크리트 벽에 Crane 간판이 걸린 불당본점 안" style="object-position:50% 40%" loading="lazy" decoding="async"></span><span class="st-tag">1호점</span><b>불당본점</b><span class="st-meta">충남 천안시 서북구 불당동</span><span class="st-go"><a href="https://m.place.naver.com/restaurant/1420335760/home" target="_blank" rel="noopener">플레이스 보기</a><a href="https://place.map.kakao.com/459783727" target="_blank" rel="noopener">카카오맵 보기</a></span></div></li>
+    <li><div class="store"><span class="st-ph"><img src="img/st-tangjeong-1055.webp" width="1055" height="1280" srcset="img/st-tangjeong-640.webp 640w, img/st-tangjeong-1055.webp 1055w" sizes="(min-width:1001px) 22vw, 70vw" alt="모퉁이 통유리에 빨간 문과 Crane 간판이 달린 탕정직영점" style="object-position:50% 18%" loading="lazy" decoding="async"></span><span class="st-tag">2호점</span><b>탕정직영점</b><span class="st-meta">충남 아산시 탕정면</span><span class="st-go"><a href="https://m.place.naver.com/restaurant/1246085125/home" target="_blank" rel="noopener">플레이스 보기</a><a href="https://place.map.kakao.com/227619303" target="_blank" rel="noopener">카카오맵 보기</a></span></div></li>
+    <li><div class="store"><span class="st-ph"><img src="img/st-sinjeongho-1280.webp" width="1280" height="1280" srcset="img/st-sinjeongho-640.webp 640w, img/st-sinjeongho-1280.webp 1280w" sizes="(min-width:1001px) 22vw, 70vw" alt="창밖으로 호수가 보이는 신정호직영점 테라스" style="object-position:50% 55%" loading="lazy" decoding="async"></span><span class="st-tag">3호점</span><b>신정호직영점</b><span class="st-meta">충남 아산시 방축동</span><span class="st-go"><a href="https://m.place.naver.com/restaurant/2097233412/home" target="_blank" rel="noopener">플레이스 보기</a><a href="https://place.map.kakao.com/962646506" target="_blank" rel="noopener">카카오맵 보기</a></span></div></li>
   </ul>
   </div>
   <div class="wrap reel-foot">
@@ -907,16 +922,16 @@ details.terms summary{cursor:pointer;padding:4px 0;text-decoration:underline;tex
   </div>
   <div class="why-grid">
     <!-- ③ 업체마다 바꾸는 그림: 가는 선 그림(stroke=currentColor, 포인트는 class="hi") -->
-    <figure class="scene"><img src="img/table-960.webp" srcset="img/table-640.webp 640w, img/table-960.webp 960w" sizes="(min-width:1001px) 40vw, 92vw" alt="파스타와 피자, 감자튀김, 샐러드, 음료가 함께 차려진 식탁" loading="lazy" decoding="async"></figure>
+    <figure class="scene"><img src="img/table-960.webp" width="960" height="1280" srcset="img/table-640.webp 640w, img/table-960.webp 960w" sizes="(min-width:1001px) 40vw, 92vw" alt="파스타와 피자, 감자튀김, 샐러드, 음료가 함께 차려진 식탁" loading="lazy" decoding="async"></figure>
     <div class="points">
       <div class="pt"><b>3곳</b><div><h3>크기가 다른 매장</h3><p>불당본점은 테이블 7개인 작은 매장입니다. 탕정직영점은 홀이 넓습니다. 신정호직영점은 2층 테라스에서 호수가 보입니다.</p></div></div>
       <div class="pt"><b>공사장</b><div><h3>매장 콘셉트</h3><p>콘크리트 벽, 주황색 카운터, 크레인 고리 간판으로 꾸몄습니다.</p></div></div>
     </div>
   </div>
   <div class="shots">
-    <figure class="fx fade-y"><img src="img/in-buldang-740.webp" srcset="img/in-buldang-640.webp 640w, img/in-buldang-740.webp 740w" sizes="(min-width:1001px) 36vw, 82vw" alt="조명이 비추는 콘크리트 벽과 주황색 카운터, 불당본점" loading="lazy" decoding="async"></figure>
-    <figure class="fx fade-y"><img src="img/in-tangjeong-960.webp" srcset="img/in-tangjeong-640.webp 640w, img/in-tangjeong-960.webp 960w" sizes="(min-width:1001px) 36vw, 82vw" alt="천장 배관이 드러난 넓은 홀, 탕정직영점" loading="lazy" decoding="async"></figure>
-    <figure class="fx fade-y"><img src="img/in-sinjeongho-1280.webp" srcset="img/in-sinjeongho-640.webp 640w, img/in-sinjeongho-1280.webp 1280w" sizes="(min-width:1001px) 36vw, 82vw" alt="호수가 내려다보이는 테라스 좌석, 신정호직영점" loading="lazy" decoding="async"></figure>
+    <figure class="fx fade-y"><img src="img/in-buldang-740.webp" width="740" height="584" srcset="img/in-buldang-640.webp 640w, img/in-buldang-740.webp 740w" sizes="(min-width:1001px) 36vw, 82vw" alt="조명이 비추는 콘크리트 벽과 주황색 카운터, 불당본점" loading="lazy" decoding="async"></figure>
+    <figure class="fx fade-y"><img src="img/in-tangjeong-960.webp" width="960" height="1280" srcset="img/in-tangjeong-640.webp 640w, img/in-tangjeong-960.webp 960w" sizes="(min-width:1001px) 36vw, 82vw" alt="천장 배관이 드러난 넓은 홀, 탕정직영점" loading="lazy" decoding="async"></figure>
+    <figure class="fx fade-y"><img src="img/in-sinjeongho-1280.webp" width="1280" height="1280" srcset="img/in-sinjeongho-640.webp 640w, img/in-sinjeongho-1280.webp 1280w" sizes="(min-width:1001px) 36vw, 82vw" alt="호수가 내려다보이는 테라스 좌석, 신정호직영점" loading="lazy" decoding="async"></figure>
   </div>
   <p class="note shots-note">왼쪽부터 불당본점, 탕정직영점, 신정호직영점.</p>
 </div></section>
