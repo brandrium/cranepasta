@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://cranepasta.brandrium.kr/sitemap.xml
+#DaumWebMasterTool:20e5bb7ddcb53f7382d84ae3f8817cfe246fa27de89e350d66f16b363bf73db0:1WWNhsBpIA71pYGMpHliMw==
